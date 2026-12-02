@@ -1,6 +1,6 @@
 # Public repository information
 
-Checked 2 December 2026. Commit lists show the current local checkout; push status is checked separately.
+Checked 2 December 2026. Commit lists are snapshots from immediately before this file was last committed.
 
 ## Week 1
 
@@ -77,10 +77,11 @@ Default branch: main
 Last five commits:
 
 ```text
-2aa8a73 repositories added
-2d62c3c Add Week 2 Python repository information
-457aed8 Add repository information
-83e9b3a Add Week 4 project files
+9a863a3 Document fresh clone README check
+e6323f3 Document repository recovery drill
+d82e2c3 Record repeated repository recovery
+7eaf0de Add Week 4 research notes
+39cc8bb Merge remote-tracking branch 'origin/main'
 ```
 
 Remotes:
