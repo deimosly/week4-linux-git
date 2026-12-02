@@ -1,10 +1,10 @@
-# Public repository information
+# Public coursework repositories
 
-Checked 2 December 2026. Commit lists are snapshots from immediately before this file was last committed.
+Checked 2 December 2026. Commit lists are snapshots from just before this file was last written.
 
-## Week 1
+## [week1](https://github.com/deimosly/week1)
 
-Repository URL: https://github.com/deimosly/week1
+First Git and ATM practice.
 
 Default branch: main
 
@@ -22,9 +22,9 @@ origin	git@github.com:deimosly/week1.git (fetch)
 origin	git@github.com:deimosly/week1.git (push)
 ```
 
-## Repository lab
+## [repo_lab](https://github.com/deimosly/repo_lab)
 
-Repository URL: https://github.com/deimosly/repo_lab
+Repository history practice.
 
 Default branch: main
 
@@ -45,9 +45,9 @@ origin	https://github.com/deimosly/repo_lab.git (fetch)
 origin	https://github.com/deimosly/repo_lab.git (push)
 ```
 
-## Week 2 Python
+## [week2-python](https://github.com/deimosly/week2-python)
 
-Repository URL: https://github.com/deimosly/week2-python
+Week 2 Python program.
 
 Default branch: main
 
@@ -68,20 +68,20 @@ origin	git@github.com:deimosly/week2-python.git (fetch)
 origin	git@github.com:deimosly/week2-python.git (push)
 ```
 
-## Week 4 Linux and Git
+## [week4-linux-git](https://github.com/deimosly/week4-linux-git)
 
-Repository URL: https://github.com/deimosly/week4-linux-git
+Linux and Git workspace assignment.
 
 Default branch: main
 
 Last five commits:
 
 ```text
+a1d8201 Refresh public repository history
 9a863a3 Document fresh clone README check
 e6323f3 Document repository recovery drill
 d82e2c3 Record repeated repository recovery
 7eaf0de Add Week 4 research notes
-39cc8bb Merge remote-tracking branch 'origin/main'
 ```
 
 Remotes:
@@ -89,5 +89,118 @@ Remotes:
 ```text
 origin	git@github.com:deimosly/week4-linux-git.git (fetch)
 origin	git@github.com:deimosly/week4-linux-git.git (push)
+```
+
+## [history_lab](https://github.com/deimosly/history_lab)
+
+Git history and browser-edit lab.
+
+Default branch: main
+
+Last five commits:
+
+```text
+e731272 Add browser edit example
+daa53b9 Rename greeting program
+f7a4ec7 Print course name
+9546b81 Add greeting program
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/history_lab.git (fetch)
+origin	git@github.com:deimosly/history_lab.git (push)
+```
+
+## [first_project](https://github.com/deimosly/first_project)
+
+Committed Python quiz.
+
+Default branch: main
+
+Last five commits:
+
+```text
+24ecefe Ignore generated Python files
+2ef10b4 Add MIT license
+2b89493 Document quiz usage
+f1f8d8f Add third question
+e9d3442 Add reusable score formatter
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/first_project.git (fetch)
+origin	git@github.com:deimosly/first_project.git (push)
+```
+
+## [conflict_lab](https://github.com/deimosly/conflict_lab)
+
+Merge and recovery lab.
+
+Default branch: main
+
+Last five commits:
+
+```text
+3c0d24a Document conflict recovery
+65732ae Revert "Break subtraction for revert drill"
+3d5d71c Break subtraction for revert drill
+9506b7e Add calculator functions
+149ee45 Merge both test requirements
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/conflict_lab.git (fetch)
+origin	git@github.com:deimosly/conflict_lab.git (push)
+```
+
+## [weekly_tools](https://github.com/deimosly/weekly_tools)
+
+Versioned temperature tool.
+
+Default branch: main
+
+Last five commits:
+
+```text
+bd2252b Document weekly temperatures tool
+6bc0b37 Format temperature report with units
+333edc1 Validate optional temperature input
+094ef0c Add weekly temperatures program
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/weekly_tools.git (fetch)
+origin	git@github.com:deimosly/weekly_tools.git (push)
+```
+
+## [shared_project](https://github.com/deimosly/shared_project)
+
+Calculator collaboration and recovery drill.
+
+Default branch: main
+
+Last five commits:
+
+```text
+6fe0953 Document safe undo commands
+b6f31af Document calculator project
+bf00eb9 Revert "Break subtraction for recovery drill"
+0b1768e Break subtraction for recovery drill
+d6772ae Merge calculator messages from both clones
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/shared_project.git (fetch)
+origin	git@github.com:deimosly/shared_project.git (push)
 ```
 
