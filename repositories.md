@@ -1,23 +1,92 @@
-# Repository Information
+# Public repository information
 
-## Repository URL
-git@github.com:deimosly/week4-linux-git.git
+Checked 2 December 2026. Commit lists show the current local checkout; push status is checked separately.
 
-## Default Branch
-main
+## Week 1
 
-## Last Five Commits
-83e9b3a Add Week 4 project files
+Repository URL: https://github.com/deimosly/week1
 
-## Remotes
-origin	git@github.com:deimosly/week4-linux-git.git (fetch)
-origin	git@github.com:deimosly/week4-linux-git.git (push)
-
-## Week 2 Python Repository
-
-Repository URL:
-https://github.com/deimosly/week2-python
+Default branch: main
 
 Last five commits:
 
+```text
+c0ad39c second commit
+205a301 first commit
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/week1.git (fetch)
+origin	git@github.com:deimosly/week1.git (push)
+```
+
+## Repository lab
+
+Repository URL: https://github.com/deimosly/repo_lab
+
+Default branch: main
+
+Last five commits:
+
+```text
+744bf10 Update notes.md
+bf4c554 Delete ideas
+098826e Renamed draft to ideas
+a2b4407 Add draft
+32a6fd0 My second note
+```
+
+Remotes:
+
+```text
+origin	https://github.com/deimosly/repo_lab.git (fetch)
+origin	https://github.com/deimosly/repo_lab.git (push)
+```
+
+## Week 2 Python
+
+Repository URL: https://github.com/deimosly/week2-python
+
+Default branch: main
+
+Last five commits:
+
+```text
+4b3ce12 Document number guessing program
+dc90ea7 Implement number guessing program
+5d94054 Add Python gitignore
+5ab0403 Add first Python program
+a2baeac Add README
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/week2-python.git (fetch)
+origin	git@github.com:deimosly/week2-python.git (push)
+```
+
+## Week 4 Linux and Git
+
+Repository URL: https://github.com/deimosly/week4-linux-git
+
+Default branch: main
+
+Last five commits:
+
+```text
+2aa8a73 repositories added
+2d62c3c Add Week 2 Python repository information
+457aed8 Add repository information
+83e9b3a Add Week 4 project files
+```
+
+Remotes:
+
+```text
+origin	git@github.com:deimosly/week4-linux-git.git (fetch)
+origin	git@github.com:deimosly/week4-linux-git.git (push)
+```
 
